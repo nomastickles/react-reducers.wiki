@@ -32,6 +32,10 @@ useReducer + useContext is a great alernative to redux for non system wide compo
 
 ^ don't memoize if you don't have to. more code is more code.
 
+[https://en.wikipedia.org/wiki/Conway%27s_law](https://en.wikipedia.org/wiki/Conway%27s_law)
+
+^ code organization always follows it's human communication organization
+
 💥 🧪 ways to code:
 
 [https://kentcdodds.com/blog/common-mistakes-with-react-testing-library](https://kentcdodds.com/blog/common-mistakes-with-react-testing-library)
