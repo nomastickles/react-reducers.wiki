@@ -16,7 +16,7 @@ useReducer + useContext is a great alernative to redux for non system wide compo
 
 💥 [https://github.com/reduxjs/reselect](https://github.com/reduxjs/reselect)
 
-^ use this to memoize redux selections. Hint: this + useselector with lodash.isEqual = ⚡️⚡️
+^ use this to memoize redux selectors. Hint: this + useSelector with lodash.isEqual = ⚡️⚡️
 
 💥 [https://testing-library.com/docs/react-testing-library/intro/](https://testing-library.com/docs/react-testing-library/intro/)
 
