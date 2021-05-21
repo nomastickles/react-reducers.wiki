@@ -8,7 +8,7 @@
 
 💥 [https://redux-toolkit.js.org/](https://redux-toolkit.js.org/)
 
-^ use this with or without redux to create easy flexible reducer patterns from top to bottom. redux is great but the game is more about capitalizing on the reducer/flux pattern than anything. the pub sub pattern is powerful. use useState only for simple things otherwise use redux or useReducer.  
+^ use this with or without redux to create easy flexible reducer patterns from top to bottom. redux == ❤️❤️ however the game is more about capitalizing on the reducer/flux pattern than anything. the pub sub pattern is powerful. use useState only for simple things otherwise use redux or useReducer.  
 
 💥 [https://github.com/nomastickles/react-reducers](https://github.com/nomastickles/react-reducers)
 
