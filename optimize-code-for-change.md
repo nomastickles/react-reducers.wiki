@@ -39,5 +39,6 @@ useReducer + useContext is a great alernative to redux for non system wide compo
 💥 🧪 ways to code:
 
 [https://kentcdodds.com/blog/common-mistakes-with-react-testing-library](https://kentcdodds.com/blog/common-mistakes-with-react-testing-library)
+
 [https://medium.com/@lucksp_22012/dont-use-mock-store-use-your-real-store-b319d7e4e22e](https://medium.com/@lucksp_22012/dont-use-mock-store-use-your-real-store-b319d7e4e22e)
 
