@@ -34,7 +34,7 @@ useReducer + useContext is a great alernative to redux for non system wide compo
 
 [https://en.wikipedia.org/wiki/Conway%27s_law](https://en.wikipedia.org/wiki/Conway%27s_law)
 
-^ code organization always follows it's human communication organization
+^ code organization always follows its human communication organization
 
 💥 🧪 ways to code:
 
