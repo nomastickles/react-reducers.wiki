@@ -20,7 +20,7 @@ useReducer + useContext is a great alernative to redux for non system wide compo
 
 💥 [https://testing-library.com/docs/react-testing-library/intro/](https://testing-library.com/docs/react-testing-library/intro/)
 
-^ use this to test the UI.
+^ awesome.
 
 💥 📚 ways to code:
 
@@ -36,7 +36,7 @@ useReducer + useContext is a great alernative to redux for non system wide compo
 
 ^ code organization always follows its human communication organization
 
-💥 🧪 ways to code:
+💥 🧪 ways to test:
 
 [https://kentcdodds.com/blog/common-mistakes-with-react-testing-library](https://kentcdodds.com/blog/common-mistakes-with-react-testing-library)
 
