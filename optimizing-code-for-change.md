@@ -2,8 +2,6 @@
 
 💥 yarn
 
-`yarn create react-app react-typescript-template --template typescript`
-
 `yarn create react-app react-typescript-redux-rtk --template redux-typescript`
 
 💥 [https://redux-toolkit.js.org/](https://redux-toolkit.js.org/)
