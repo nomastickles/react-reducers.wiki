@@ -2,9 +2,9 @@
 
 💥 yarn
 
-`(yarn create react-app idea --template typescript)`
+`yarn create react-app idea --template typescript`
 
-`(yarn create react-app idea --template redux-typescript)`
+`yarn create react-app idea --template redux-typescript`
 
 💥 [https://redux-toolkit.js.org/](https://redux-toolkit.js.org/)
 
